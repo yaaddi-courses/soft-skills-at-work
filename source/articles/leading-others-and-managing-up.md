@@ -1,6 +1,6 @@
 # Delegating, coaching and managing up
 
-**Covers:** Delegation, Micromanagement, GROW model, Managing up
+**Covers:** Delegation, Micromanagement, GROW model, Managing up, GROW
 
 ## Working through people {#overview}
 As your career grows, more of your results come from other people: those you help, those who help you and the manager who sets your direction. Three skills cover these downward and upward relationships. You can give work away well. You can coach instead of command. And you can help your own manager succeed.

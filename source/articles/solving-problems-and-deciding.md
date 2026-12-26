@@ -1,6 +1,6 @@
 # Solving problems and making decisions
 
-**Covers:** Root cause, 5 Whys, Decision matrix, Confirmation bias, Sunk cost fallacy
+**Covers:** Root cause, 5 Whys, Decision matrix, Confirmation bias, Sunk cost fallacy, Sunk cost, Sunk costs
 
 ## Fix the right thing, then choose well {#overview}
 Two kinds of mistakes waste a lot of effort at work. One is fixing a symptom, so the problem comes back. The other is choosing an option for the wrong reasons, such as liking a familiar idea or refusing to give up on a bad one. In this article we will look at two tools for the first problem and three ideas for the second.

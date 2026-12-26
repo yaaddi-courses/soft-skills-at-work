@@ -1,6 +1,6 @@
 # Managing time and focus
 
-**Covers:** Eisenhower matrix, Time blocking, Pomodoro technique, Procrastination, Deep work
+**Covers:** Eisenhower matrix, Time blocking, Pomodoro technique, Pomodoro, Procrastination, Two-minute rule, Deep work
 
 ## Time is fixed, attention is not {#overview}
 Everyone gets 24 hours a day, so the real question is where your attention goes. Many people feel busy all day and still miss what matters, because urgent small things crowd out important big ones. In this article we will join five tools: one for choosing what to do, two for scheduling it, one for getting started, and one for protecting concentration.
@@ -29,6 +29,9 @@ The short, fixed length makes a big task feel manageable, and the timer protects
 Why do we put off tasks we know we should do? Procrastination is putting off a task even though you know that delay will cost you. Research suggests it is less about laziness or bad planning than about avoiding an unpleasant feeling, such as boredom, fear of failure or confusion about where to start.
 
 Some ways to break it: make the first step tiny, such as "open the document and write one sentence", use a five-minute start, remove the cause of the feeling by asking for help or clarifying the goal, and set a Pomodoro. Starting changes the feeling, and the task often gets easier once you have begun.
+
+## Two-minute rule {#two-minute-rule}
+Some tasks cost more to remember than to finish. The two-minute rule, popularized by David Allen, says that if something takes less than two minutes, you do it now. Use it when you are sorting your inbox or list, not in the middle of focused work.
 
 ## Deep work {#deep-work}
 Some tasks need your full mind. Deep work is focused, distraction-free work on a demanding task. The professor Cal Newport used the phrase in his 2016 book. It contrasts with shallow work such as replying to routine messages. Deep work produces the things that are hard to copy, like a design, a plan or a piece of code.

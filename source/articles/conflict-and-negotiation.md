@@ -1,6 +1,6 @@
 # Conflict and negotiation
 
-**Covers:** Thomas-Kilmann modes, Interest-based approach, BATNA, Anchoring
+**Covers:** Thomas-Kilmann modes, Thomas-Kilmann, Interest-based approach, BATNA, Anchoring, Anchor, Win-win
 
 ## Two sides of the same table {#overview}
 Conflict and negotiation look different, but they share a problem: two people want something and cannot both have all of it. In conflict the issue is often a disagreement about work. In negotiation it is a deal, such as a salary or a deadline. Four ideas help in both cases: knowing your usual style, looking beneath demands for needs, knowing your fallback, and watching out for the first number. Let's take them one by one.
@@ -14,7 +14,7 @@ When you disagree with someone, what do you usually do? Kenneth Thomas and Ralph
 - **Compromising:** medium on both. Each side gives up part of what it wants.
 - **Collaborating:** high on both. You look for a solution that meets both goals.
 
-No mode is always right. Competing suits an emergency, avoiding suits a minor issue or a heated moment, and accommodating suits a matter that matters more to the other person. Collaborating takes the most time, so it pays off on important issues. Most people have a favourite mode that they overuse, so noticing yours is the first step.
+No mode is always right. Competing suits an emergency, avoiding suits a minor issue or a heated moment, and accommodating suits a matter that matters more to the other person. Collaborating takes the most time, so it pays off on important issues. Most people have a favorite mode that they overuse, so noticing yours is the first step.
 
 ## Interest-based approach {#interest-based-approach}
 The interest-based approach resolves a conflict by looking at what each side needs and why, instead of the positions they first announce. The idea comes from the book "Getting to Yes" by Roger Fisher and William Ury.
@@ -29,17 +29,23 @@ Work out yours before you start. If you are negotiating a salary, it might be a 
 ## Anchoring {#anchoring}
 The first number or idea mentioned has a strong pull on everything that follows. That pull is called anchoring. Psychologists Amos Tversky and Daniel Kahneman showed it in 1974: people's estimates moved toward a random number they had seen moments earlier.
 
-In a negotiation, the first offer sets the range. If the seller asks 20,000 and the buyer answers 10,000, the final price will probably land near 15,000, the middle. If you can make the first offer, make a considered one. If the other side does, do not adjust from their number: restate your own reasoning and your own figure.
+In a negotiation, the first offer pulls the discussion toward it. If a seller asks 20,000, a buyer who starts thinking from that number is likely to end higher than one who prepared a figure first. It does not fix the result, which also depends on each side's alternatives and reasons. If the other side speaks first, do not just adjust from their number: restate your own reasoning and your own figure.
+
+## Win-win {#win-win}
+A win-win result leaves both sides better off than they would be without a deal. It usually comes from trading: you give way on something that matters little to you and much to them, and they do the same. Adding issues, such as dates or training, gives more to trade.
+
+## A difficult conversation {#difficult-conversation}
+Some talks are uncomfortable to start. Choose a private moment, say what you observed and why it matters, then ask for the other view and listen. Finish by agreeing who will do what, and when you will check back.
 
 ## A worked example {#example}
 Lena wants a salary of 60,000. The employer first says 52,000. Let's follow her.
 
 1. Lena's BATNA is her current job at 54,000 plus a pending interview elsewhere. So she can refuse anything under 54,000.
 2. The 52,000 is an anchor. Lena does not respond with 56,000, which would accept the anchor's range. She restates her research: "Similar roles in this city pay 58,000 to 64,000, so I am asking for 60,000."
-3. She asks about interests: "What matters most for this role?" The employer says the budget is fixed but they can offer extra leave.
-4. They agree on 57,000 and five extra days of leave, which is a collaborative result.
+3. She asks about interests: "What matters most for this role?" The employer says the salary budget stops at 57,000 but they can offer extra leave.
+4. They agree on 57,000 and five extra days of leave. Both gave ground on pay and found something else to trade.
 
-Compare with the compromise mode: splitting 52,000 and 60,000 gives 56,000 and no extra leave. The interest-based talk produced a better deal for both.
+Compare with splitting the difference: 52,000 and 60,000 give 56,000 and no extra leave. Asking about interests let Lena gain more, while the employer filled the role within its limit.
 
 ## A common mistake {#mistake}
 A common slip is treating a single mode as the best one. A person who always collaborates can waste time on small matters, and a person who always competes damages relationships.

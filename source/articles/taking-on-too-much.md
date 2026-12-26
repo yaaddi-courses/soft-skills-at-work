@@ -6,7 +6,7 @@
 Overload rarely arrives in one dramatic moment. It builds from small yeses: one more request, one more feature, one more evening of work. Each addition seems reasonable on its own. In this article we follow two linked problems, one in the work itself and one in the person doing it.
 
 ## Scope creep {#scope-creep}
-Picture a project agreed at a fixed size. Then the requests start: "Could you also add a filter?", "Can we change the colours?", "While you are there, fix this other page". Scope creep is the slow growth of a project beyond what was first agreed, without matching extra time, money or people. It rarely comes from one big demand. It comes from small additions.
+Picture a project agreed at a fixed size. Then the requests start: "Could you also add a filter?", "Can we change the colors?", "While you are there, fix this other page". Scope creep is the slow growth of a project beyond what was first agreed, without matching extra time, money or people. It rarely comes from one big demand. It comes from small additions.
 
 Each request may be sensible, but together they push the deadline and the budget. The team ends up late, tired and apologizing for work the client did not originally ask for.
 
@@ -24,7 +24,7 @@ A web project is agreed at 100 hours over 5 weeks. Let's see how small additions
 
 | Request | Extra hours |
 |---|---|
-| Change button colours | 2 |
+| Change button colors | 2 |
 | Add a search filter | 12 |
 | Rework the contact page | 8 |
 | "One more report" | 10 |

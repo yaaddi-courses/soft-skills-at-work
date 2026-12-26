@@ -1,6 +1,6 @@
 # Feedback that people can use
 
-**Covers:** SBI model, SBI, Feedforward, Growth mindset
+**Covers:** SBI model, SBI, SBII, Feedforward, Growth mindset, Fixed mindset
 
 ## Why feedback often fails {#overview}
 Feedback is meant to help someone improve, yet it often leaves people hurt or confused. Think of the last time you heard "be more professional". What were you supposed to do with that? The usual reasons feedback fails are that it is too vague, too personal ("you are careless") or too late. Three ideas make it more useful: a clear structure, a forward focus, and a mindset in which the receiver can actually take it in.
@@ -16,6 +16,9 @@ A sentence in this shape sounds like: "In yesterday's client call (situation), y
 
 ## SBI {#sbi}
 People often say "SBI" as a shorthand: "Let me give you some SBI on the presentation." When you hear it, the speaker intends the same three steps. If you want feedback from a colleague, you can ask for it in this form: "Could you give me the situation, behavior and impact?"
+
+## SBII {#sbii}
+The Center for Creative Leadership extends the model to SBII by adding a fourth step, Intent. After describing the impact, ask what the person was trying to do: "What were you hoping to achieve?" Then listen. You cannot know someone's intention without asking, and the answer often shows a gap between what they meant and how it landed.
 
 ## Feedforward {#feedforward}
 The past cannot be changed, so talking only about it can make people defensive. Feedforward points to what someone can do better next time instead of what went wrong before. The coach Marshall Goldsmith popularized the term. Suggestions for the future feel like help.

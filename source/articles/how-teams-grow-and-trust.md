@@ -1,6 +1,6 @@
 # How teams grow, and why trust matters
 
-**Covers:** Tuckman's stages, Psychological safety
+**Covers:** Tuckman's stages, Psychological safety, Tuckman's
 
 ## Teams are not born ready {#overview}
 A new group of people does not become a team the moment they are given one name and one goal. They go through a predictable development, and their results depend on how safe members feel to speak. If you understand both ideas, you can tell a normal rough patch from a real problem, whether you are a manager or a colleague.
