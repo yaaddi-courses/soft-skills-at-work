@@ -182,7 +182,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 181,7,multiple_choice,main,,What builds trust?,Promising everything|Keeping promises|Dodging topics,1,,,Trust grows slowly and breaks fast. Keeping promises builds it; promising everything or dodging topics does not. Be transparent.
 182,7,true_false,exercise,181,Admitting mistakes damages trust.,,false,,,False. Owning mistakes builds trust.
 183,7,select_blank,exercise,181,Be ___ about problems.,optimistic|selective|transparent,2,,,Share information openly.
-184,7,multiple_choice,exercise,181,You can't keep a promise. First?,Warn early|Stay silent|Explain afterwards,0,,,"Keep promises or warn early. ""Stay silent"" or explaining afterwards leaves no time to plan."
+184,7,multiple_choice,exercise,181,"When you can't keep promises, first:",Warn early|Stay silent|Explain afterwards,0,,,"Keep promises or warn early. ""Stay silent"" or explaining afterwards leaves no time to plan."
 185,7,true_false,exercise,181,Small promises matter for trust.,,true,,,True. Reliability is built in small ways.
 186,7,multiple_choice,exercise,181,Which hurts trust?,Admitting limits|Hiding errors|Sharing information,1,,,Hiding errors breaks trust. Admitting limits and sharing information build it.
 187,7,select_blank,exercise,181,Own your ___.,meetings|calendar|mistakes,2,,,Admitting errors builds credibility. Admit mistakes early.

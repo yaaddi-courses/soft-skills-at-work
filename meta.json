@@ -4,7 +4,7 @@
   "description": "The people skills that move careers: listening, writing and speaking clearly, feedback, conflict, negotiation, time and focus, decisions and leading others, built on proven frameworks you can use tomorrow.",
   "image": "cover.png",
   "file": "soft-skills-at-work.zip",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "tags": [
     "soft-skills",
     "workplace",
@@ -38,6 +38,11 @@
       "version": "1.1.0",
       "date": "2026-12-25",
       "notes": "Clearer questions and answers, 27 new cards, 3 new articles and new pictures"
+    },
+    {
+      "version": "1.1.1",
+      "date": "2026-12-26",
+      "notes": "Clarified wording on keeping promises practice card."
     }
   ],
   "toc": [
